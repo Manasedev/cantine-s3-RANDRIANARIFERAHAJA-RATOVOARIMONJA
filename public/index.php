@@ -63,8 +63,14 @@ Flight::route('POST /reserver', function () {
         return;
     }
 
-    $montant = 0; // niveau 1 : le prix arrive au niveau 2
-
+    $stmt = $pdo->prepare('SELECT prix FROM menus WHERE code = :code');
+    $stmt->execute([':code' => $menu]);
+    $montant = Tarif::calculer(
+        (int) $stmt->fetchColumn(),
+        (int) $couverts,
+        Disponibilite::ecartJours($debut, $fin) + 1,
+        Disponibilite::ecartJours($jour, $debut)
+    );
     $stmt = $pdo->prepare(
         "INSERT INTO reservations (client, menu, couverts, date_debut, date_fin, montant, statut, date_reservation)
          VALUES (:client, :menu, :couverts, :debut, :fin, :montant, 'confirmee', :jour)"
