@@ -87,5 +87,10 @@ Flight::route('POST /reserver', function () {
         $jour
     );
 });
+Flight::route('POST /annuler/@id', function (string $id) {
+    $jour = trim((string) (Flight::request()->data->getData()['date_jour'] ?? ''));
+    [$ok, $message] = Annulation::annuler(Database::connexion(), $id, $jour);
+    afficherPage($message, $ok ? 'succes' : 'erreur', [], $jour);
+});
 
 Flight::start();
