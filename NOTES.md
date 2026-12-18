@@ -4,8 +4,8 @@
 
 | | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
 |---|---|---|---|
-| Étudiant A | | ETU | |
-| Étudiant B | | ETU | |
+| Étudiant A | RATOVOARIMONJA| ETU4650 | Manasedev|
+| Étudiant B | RANDRIANRIFERAHAJA| ETU4880 | DotaNM123|
 
 Adresse du dépôt public : 
 
@@ -87,7 +87,7 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 ## Réponses aux questions de réflexion
 
 ### Niveau 1
- 
+
     1.Ils ne garantissent pas la cohérence des données.
     Les données peuvent être envoyées directement au serveur sans passer par le formulaire.
     2.Pendant la requete , avec une condition where statut != annulee . Elle voirait son nom s'affiche mais sa commande est deja annulle et ne peux plus etre clique
