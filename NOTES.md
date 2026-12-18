@@ -87,10 +87,11 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 ## Réponses aux questions de réflexion
 
 ### Niveau 1
-
-1. 
-2. 
-3. 
+ 
+    1.Ils ne garantissent pas la cohérence des données.
+    Les données peuvent être envoyées directement au serveur sans passer par le formulaire.
+    2.Pendant la requete , avec une condition where statut != annulee . Elle voirait son nom s'affiche mais sa commande est deja annulle et ne peux plus etre clique
+    3.Pour mieux gerer le blocs de code en cas d'erreurs , et aussi pour avoir une meilleur fractionnnement des codes
 
 ### Niveau 2
 
